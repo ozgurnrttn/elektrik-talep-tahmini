@@ -6,6 +6,17 @@ eğitilerek sınandı ve EPİAŞ'ta yayımlanan resmi gün öncesi tahminle (Yü
 
 **Rapor:** https://ozgurnurettinozturk.com/elektrik-talep-tahmini
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | Elektrik depolanamadığı için ertesi günün tüketimi bir gün önceden, saat saat tahmin edilmeli. Basit bir kuraldan ve resmi tahminden daha iyisi yapılabilir mi? |
+| **Yaklaşım** | Türkiye'nin 85.584 saatlik tüketim verisiyle hedefi son haftaya oran olarak kuran, takvimi açıkça bilen bir model kurdum ve onu 57 ay boyunca her gün yalnızca o güne kadar bilinenlerle sınadım; EPİAŞ'ın resmi Yük Tahmin Planı ile aynı saatlerde karşılaştırdım. |
+| **Bulgu** | Saatlik hata %2,1; “geçen haftayı kopyala” kuralı %5,2. Bayramlarda kural %38 yanılırken model %4'te kalıyor. Günlerin %77'sinde günlük hata %2'nin altında; asıl risk yılda birkaç günde, çoğu takvimle ilgili, toplanıyor. |
+| **Önerilen aksiyon** | Tahmini ortalama hatayla değil “hangi günlerde güvenilmez” sorusuyla kullanmak: bayram, arife ve köprü günleri için ayrı uyarı ve ek tampon planlamak; modeli takvim bilgisiyle düzenli olarak yeniden sınamak. |
+<!-- /ozet -->
+
 ## Sonuçlar
 
 Test dönemi 1 Ocak 2022 – 30 Eylül 2026, 41.616 saat. Kural: D günü, en geç D−2 günü sonuna kadar
